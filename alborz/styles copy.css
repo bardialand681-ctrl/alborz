@@ -1,0 +1,234 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #070b16;
+    color: #ffffff;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b1120;
+    border-bottom: 1px solid #172b4d;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    direction: ltr;
+}
+
+.logo span {
+    color: #00bfff;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #cbd5e1;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00bfff;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 600px;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            #12345a 0%,
+            #070b16 55%
+        );
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.tag {
+    color: #00bfff;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin: 20px 0;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #00bfff;
+    text-shadow: 0 0 25px #008cff66;
+}
+
+.hero p {
+    color: #aab8ca;
+    max-width: 450px;
+    line-height: 2.2;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #008cff;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    box-shadow: 0 0 25px #008cff55;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: #00bfff;
+    transform: translateY(-4px);
+}
+
+/* HERO IMAGE */
+
+.hero-image {
+    flex: 1;
+    max-width: 550px;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #008cff88;
+    box-shadow: 0 0 40px #008cff22;
+}
+
+.hero-image img {
+    width: 100%;
+    display: block;
+}
+
+/* ABOUT */
+
+.about {
+    padding: 100px 12%;
+    text-align: center;
+    background: #0b1120;
+}
+
+.about h2,
+.laboratory h2 {
+    font-size: 32px;
+    margin: 20px 0;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #aab8ca;
+    line-height: 2.5;
+}
+
+/* LABORATORY */
+
+.laboratory {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.lab-image {
+    max-width: 950px;
+    margin: 40px auto 0;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid #008cff88;
+    box-shadow: 0 0 35px #008cff22;
+}
+
+.lab-image img {
+    width: 100%;
+    display: block;
+}
+
+/* FOOTER */
+
+footer {
+    background: #0b1120;
+    padding: 45px 20px;
+    text-align: center;
+    border-top: 1px solid #172b4d;
+}
+
+footer h2 {
+    color: #00bfff;
+    letter-spacing: 3px;
+}
+
+footer p {
+    color: #aab8ca;
+    margin: 10px 0;
+}
+
+footer span {
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .hero p {
+        margin: 0 auto 30px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+}
